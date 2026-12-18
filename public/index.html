@@ -1,0 +1,41 @@
+<!doctype html>
+<html lang="es">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <meta name="theme-color" content="#00A49C">
+  <meta name="mobile-web-app-capable" content="yes">
+  <meta name="apple-mobile-web-app-capable" content="yes">
+  <title>Bocados</title>
+  <link rel="icon" href="/icon.svg" type="image/svg+xml">
+  <link rel="manifest" href="/manifest.webmanifest">
+  <script>try { var t = localStorage.getItem('bocados_tema') || 'light'; if (t !== 'auto') document.documentElement.dataset.theme = t; } catch (e) { document.documentElement.dataset.theme = 'light'; }</script>
+  <link rel="stylesheet" href="/styles.css">
+</head>
+<body>
+  <header class="topbar">
+    <a class="brand" href="#/ventas"><img src="/icon.svg" alt=""><span id="brand-name">Bocados</span></a>
+    <nav class="tabs" id="tabs">
+      <a href="#/ventas" data-tab="ventas">Ventas</a>
+      <a href="#/pendientes" data-tab="pendientes">Pendientes</a>
+      <a href="#/cuentas" data-tab="cuentas">Cuentas</a>
+      <a href="#/carta" data-tab="carta">Carta y costos</a>
+      <a href="#/productos" data-tab="productos">Productos nuevos</a>
+      <a href="#/ajustes" data-tab="ajustes">Ajustes</a>
+    </nav>
+    <span class="conn" id="conn" title="Conexión en tiempo real"></span>
+  </header>
+  <main id="app"></main>
+  <nav class="bottomnav" id="bottomnav">
+    <a href="#/ventas" data-tab="ventas"><svg viewBox="0 0 24 24"><path d="M6 3h12v18l-3-2-3 2-3-2-3 2zM9 8h6M9 12h6"/></svg>Ventas</a>
+    <a href="#/pendientes" data-tab="pendientes"><svg viewBox="0 0 24 24"><path d="M9 6h11M9 12h11M9 18h11M3.5 6l1.5 1.5L7.5 5M3.5 12l1.5 1.5L7.5 11M3.5 18l1.5 1.5L7.5 17"/></svg>Pendientes</a>
+    <a href="#/cuentas" data-tab="cuentas"><svg viewBox="0 0 24 24"><path d="M4 20V10M10 20V4M16 20v-7M22 20H2"/></svg>Cuentas</a>
+    <a href="#/carta" data-tab="carta"><svg viewBox="0 0 24 24"><path d="M5 4h11a3 3 0 0 1 3 3v13H8a3 3 0 0 1-3-3zM9 9h6M9 13h4"/></svg>Carta</a>
+    <a href="#/productos" data-tab="productos"><svg viewBox="0 0 24 24"><path d="M12 5v14M5 12h14"/><rect x="3" y="3" width="18" height="18" rx="4"/></svg>Nuevos</a>
+    <a href="#/ajustes" data-tab="ajustes"><svg viewBox="0 0 24 24"><circle cx="12" cy="12" r="3"/><path d="M12 2v3M12 19v3M2 12h3M19 12h3M4.9 4.9l2.1 2.1M17 17l2.1 2.1M4.9 19.1 7 17M17 7l2.1-2.1"/></svg>Ajustes</a>
+  </nav>
+  <div id="modal-root"></div>
+  <div id="toast" class="toast" role="status" aria-live="polite"></div>
+  <script src="/app.js"></script>
+</body>
+</html>

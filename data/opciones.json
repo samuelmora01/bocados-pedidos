@@ -1,0 +1,99 @@
+{
+  "nota": "Opciones que se eligen al vender (sabores de helado, frutas, salsas y toppings). Datos de ejemplo.",
+  "catalogos": {
+    "sabores": [
+      "Chocolate",
+      "Fresa",
+      "Vainilla",
+      "Arequipe",
+      "Maracuyá",
+      "Mora",
+      "Café",
+      "Brownie",
+      "Frutos rojos"
+    ],
+    "frutas": [
+      "Fresas",
+      "Durazno",
+      "Banano"
+    ],
+    "frutas_copa": [
+      "Fresa",
+      "Banano",
+      "Piña",
+      "Papaya",
+      "Kiwi",
+      "Manzana",
+      "Mango"
+    ],
+    "salsas": [
+      "Arequipe",
+      "Mora",
+      "Chocolate",
+      "Leche condensada"
+    ],
+    "toppings": [
+      "Chips de chocolate",
+      "Lluvia de colores",
+      "Maní",
+      "Coco",
+      "Galleta triturada"
+    ]
+  },
+  "bolas": {
+    "1": [
+      "Conito feliz",
+      "Cono sencillo",
+      "Brownie con helado"
+    ],
+    "2": [
+      "Copa Brisa",
+      "Osito de fresa",
+      "Cono doble"
+    ],
+    "3": [
+      "Banana split"
+    ]
+  },
+  "frutas": {
+    "Banana split": {
+      "catalogo": "frutas",
+      "min": 1,
+      "max": 1
+    },
+    "Copa Tropical": {
+      "catalogo": "frutas_copa",
+      "min": 1,
+      "max": 3
+    }
+  },
+  "salsas": {
+    "max": 2,
+    "productos": [
+      "Banana split",
+      "Copa Volcán",
+      "Brownie con helado",
+      "Cono sencillo",
+      "Cono doble",
+      "Waffle clásico"
+    ]
+  },
+  "toppings": {
+    "max": 2,
+    "productos": [
+      "Banana split",
+      "Brownie con helado",
+      "Waffle clásico"
+    ]
+  },
+  "adiciones": {
+    "Bola de helado": "sabores",
+    "Fruta o verdura": "frutas_copa"
+  },
+  "solo_nota": {
+    "_ayuda": "Productos de estas categorías piden solo una nota al venderlos (dedicatoria, hora de entrega…)",
+    "categorias": [
+      "Desayunos"
+    ]
+  }
+}

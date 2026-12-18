@@ -1,0 +1,2198 @@
+{
+ "origen": "Datos de ejemplo inventados (no son datos reales).",
+ "insumos": [
+  {
+   "id": 1,
+   "nombre": "Pan artesanal",
+   "tipo": "ALIMENTO",
+   "categoria": "Panadería",
+   "proveedor": "Panadería Aurora",
+   "presentacion": 1,
+   "unidad": "und",
+   "precio_presentacion": 1400
+  },
+  {
+   "id": 2,
+   "nombre": "Pan brioche",
+   "tipo": "ALIMENTO",
+   "categoria": "Panadería",
+   "proveedor": "Panadería Aurora",
+   "presentacion": 1,
+   "unidad": "und",
+   "precio_presentacion": 1900
+  },
+  {
+   "id": 3,
+   "nombre": "Cono de galleta",
+   "tipo": "ALIMENTO",
+   "categoria": "Panadería",
+   "proveedor": "Mayorista Central",
+   "presentacion": 1,
+   "unidad": "und",
+   "precio_presentacion": 450
+  },
+  {
+   "id": 4,
+   "nombre": "Oblea",
+   "tipo": "ALIMENTO",
+   "categoria": "Panadería",
+   "proveedor": "Mayorista Central",
+   "presentacion": 1,
+   "unidad": "und",
+   "precio_presentacion": 380
+  },
+  {
+   "id": 5,
+   "nombre": "Lechuga crespa",
+   "tipo": "ALIMENTO",
+   "categoria": "Verduras",
+   "proveedor": "Frutas y Verduras del Valle",
+   "presentacion": 1000,
+   "unidad": "gr",
+   "precio_presentacion": 4200
+  },
+  {
+   "id": 6,
+   "nombre": "Tomate chonto",
+   "tipo": "ALIMENTO",
+   "categoria": "Verduras",
+   "proveedor": "Frutas y Verduras del Valle",
+   "presentacion": 1000,
+   "unidad": "gr",
+   "precio_presentacion": 3600
+  },
+  {
+   "id": 7,
+   "nombre": "Cebolla caramelizada",
+   "tipo": "ALIMENTO",
+   "categoria": "Verduras",
+   "proveedor": "Frutas y Verduras del Valle",
+   "presentacion": 1000,
+   "unidad": "gr",
+   "precio_presentacion": 6500
+  },
+  {
+   "id": 8,
+   "nombre": "Maíz tierno",
+   "tipo": "ALIMENTO",
+   "categoria": "Verduras",
+   "proveedor": "Mayorista Central",
+   "presentacion": 1000,
+   "unidad": "gr",
+   "precio_presentacion": 7800
+  },
+  {
+   "id": 9,
+   "nombre": "Aguacate",
+   "tipo": "ALIMENTO",
+   "categoria": "Verduras",
+   "proveedor": "Frutas y Verduras del Valle",
+   "presentacion": 1000,
+   "unidad": "gr",
+   "precio_presentacion": 9000
+  },
+  {
+   "id": 10,
+   "nombre": "Pechuga de pollo",
+   "tipo": "ALIMENTO",
+   "categoria": "Carnes",
+   "proveedor": "Carnes La Pradera",
+   "presentacion": 1000,
+   "unidad": "gr",
+   "precio_presentacion": 15500
+  },
+  {
+   "id": 11,
+   "nombre": "Jamón de cerdo",
+   "tipo": "ALIMENTO",
+   "categoria": "Carnes",
+   "proveedor": "Carnes La Pradera",
+   "presentacion": 1000,
+   "unidad": "gr",
+   "precio_presentacion": 18900
+  },
+  {
+   "id": 12,
+   "nombre": "Tocineta",
+   "tipo": "ALIMENTO",
+   "categoria": "Carnes",
+   "proveedor": "Carnes La Pradera",
+   "presentacion": 1000,
+   "unidad": "gr",
+   "precio_presentacion": 27000
+  },
+  {
+   "id": 13,
+   "nombre": "Carne desmechada",
+   "tipo": "ALIMENTO",
+   "categoria": "Carnes",
+   "proveedor": "Carnes La Pradera",
+   "presentacion": 1000,
+   "unidad": "gr",
+   "precio_presentacion": 32000
+  },
+  {
+   "id": 14,
+   "nombre": "Queso mozzarella",
+   "tipo": "ALIMENTO",
+   "categoria": "Lácteos",
+   "proveedor": "Lácteos Monteverde",
+   "presentacion": 1000,
+   "unidad": "gr",
+   "precio_presentacion": 22000
+  },
+  {
+   "id": 15,
+   "nombre": "Queso doble crema",
+   "tipo": "ALIMENTO",
+   "categoria": "Lácteos",
+   "proveedor": "Lácteos Monteverde",
+   "presentacion": 1000,
+   "unidad": "gr",
+   "precio_presentacion": 19500
+  },
+  {
+   "id": 16,
+   "nombre": "Leche entera",
+   "tipo": "ALIMENTO",
+   "categoria": "Lácteos",
+   "proveedor": "Lácteos Monteverde",
+   "presentacion": 1000,
+   "unidad": "gr",
+   "precio_presentacion": 3300
+  },
+  {
+   "id": 17,
+   "nombre": "Crema de leche",
+   "tipo": "ALIMENTO",
+   "categoria": "Lácteos",
+   "proveedor": "Lácteos Monteverde",
+   "presentacion": 1000,
+   "unidad": "gr",
+   "precio_presentacion": 14000
+  },
+  {
+   "id": 18,
+   "nombre": "Yogur natural",
+   "tipo": "ALIMENTO",
+   "categoria": "Lácteos",
+   "proveedor": "Lácteos Monteverde",
+   "presentacion": 1000,
+   "unidad": "gr",
+   "precio_presentacion": 7000
+  },
+  {
+   "id": 19,
+   "nombre": "Mantequilla",
+   "tipo": "ALIMENTO",
+   "categoria": "Lácteos",
+   "proveedor": "Lácteos Monteverde",
+   "presentacion": 500,
+   "unidad": "gr",
+   "precio_presentacion": 11500
+  },
+  {
+   "id": 20,
+   "nombre": "Huevos",
+   "tipo": "ALIMENTO",
+   "categoria": "Lácteos",
+   "proveedor": "Granja Los Sauces",
+   "presentacion": 30,
+   "unidad": "und",
+   "precio_presentacion": 15000
+  },
+  {
+   "id": 21,
+   "nombre": "Helado de vainilla",
+   "tipo": "ALIMENTO",
+   "categoria": "Helados",
+   "proveedor": "Helados Nube",
+   "presentacion": 4000,
+   "unidad": "gr",
+   "precio_presentacion": 28000
+  },
+  {
+   "id": 22,
+   "nombre": "Helado de chocolate",
+   "tipo": "ALIMENTO",
+   "categoria": "Helados",
+   "proveedor": "Helados Nube",
+   "presentacion": 4000,
+   "unidad": "gr",
+   "precio_presentacion": 29000
+  },
+  {
+   "id": 23,
+   "nombre": "Helado de fresa",
+   "tipo": "ALIMENTO",
+   "categoria": "Helados",
+   "proveedor": "Helados Nube",
+   "presentacion": 4000,
+   "unidad": "gr",
+   "precio_presentacion": 28000
+  },
+  {
+   "id": 24,
+   "nombre": "Helado de arequipe",
+   "tipo": "ALIMENTO",
+   "categoria": "Helados",
+   "proveedor": "Helados Nube",
+   "presentacion": 4000,
+   "unidad": "gr",
+   "precio_presentacion": 30000
+  },
+  {
+   "id": 25,
+   "nombre": "Helado de maracuyá",
+   "tipo": "ALIMENTO",
+   "categoria": "Helados",
+   "proveedor": "Helados Nube",
+   "presentacion": 4000,
+   "unidad": "gr",
+   "precio_presentacion": 28500
+  },
+  {
+   "id": 26,
+   "nombre": "Fresa",
+   "tipo": "ALIMENTO",
+   "categoria": "Frutas",
+   "proveedor": "Frutas y Verduras del Valle",
+   "presentacion": 1000,
+   "unidad": "gr",
+   "precio_presentacion": 8500
+  },
+  {
+   "id": 27,
+   "nombre": "Banano",
+   "tipo": "ALIMENTO",
+   "categoria": "Frutas",
+   "proveedor": "Frutas y Verduras del Valle",
+   "presentacion": 1000,
+   "unidad": "gr",
+   "precio_presentacion": 3200
+  },
+  {
+   "id": 28,
+   "nombre": "Durazno en almíbar",
+   "tipo": "ALIMENTO",
+   "categoria": "Frutas",
+   "proveedor": "Mayorista Central",
+   "presentacion": 820,
+   "unidad": "gr",
+   "precio_presentacion": 9800
+  },
+  {
+   "id": 29,
+   "nombre": "Mora",
+   "tipo": "ALIMENTO",
+   "categoria": "Frutas",
+   "proveedor": "Frutas y Verduras del Valle",
+   "presentacion": 1000,
+   "unidad": "gr",
+   "precio_presentacion": 7200
+  },
+  {
+   "id": 30,
+   "nombre": "Maracuyá",
+   "tipo": "ALIMENTO",
+   "categoria": "Frutas",
+   "proveedor": "Frutas y Verduras del Valle",
+   "presentacion": 1000,
+   "unidad": "gr",
+   "precio_presentacion": 6800
+  },
+  {
+   "id": 31,
+   "nombre": "Limón",
+   "tipo": "ALIMENTO",
+   "categoria": "Frutas",
+   "proveedor": "Frutas y Verduras del Valle",
+   "presentacion": 1000,
+   "unidad": "gr",
+   "precio_presentacion": 4500
+  },
+  {
+   "id": 32,
+   "nombre": "Mango",
+   "tipo": "ALIMENTO",
+   "categoria": "Frutas",
+   "proveedor": "Frutas y Verduras del Valle",
+   "presentacion": 1000,
+   "unidad": "gr",
+   "precio_presentacion": 5200
+  },
+  {
+   "id": 33,
+   "nombre": "Harina de trigo",
+   "tipo": "ALIMENTO",
+   "categoria": "Abarrotes",
+   "proveedor": "Mayorista Central",
+   "presentacion": 1000,
+   "unidad": "gr",
+   "precio_presentacion": 3100
+  },
+  {
+   "id": 34,
+   "nombre": "Azúcar",
+   "tipo": "ALIMENTO",
+   "categoria": "Abarrotes",
+   "proveedor": "Mayorista Central",
+   "presentacion": 1000,
+   "unidad": "gr",
+   "precio_presentacion": 3800
+  },
+  {
+   "id": 35,
+   "nombre": "Sal",
+   "tipo": "ALIMENTO",
+   "categoria": "Abarrotes",
+   "proveedor": "Mayorista Central",
+   "presentacion": 1000,
+   "unidad": "gr",
+   "precio_presentacion": 1200
+  },
+  {
+   "id": 36,
+   "nombre": "Polvo de hornear",
+   "tipo": "ALIMENTO",
+   "categoria": "Abarrotes",
+   "proveedor": "Mayorista Central",
+   "presentacion": 500,
+   "unidad": "gr",
+   "precio_presentacion": 9000
+  },
+  {
+   "id": 37,
+   "nombre": "Esencia de vainilla",
+   "tipo": "ALIMENTO",
+   "categoria": "Abarrotes",
+   "proveedor": "Mayorista Central",
+   "presentacion": 500,
+   "unidad": "gr",
+   "precio_presentacion": 12500
+  },
+  {
+   "id": 38,
+   "nombre": "Salsa de chocolate",
+   "tipo": "ALIMENTO",
+   "categoria": "Abarrotes",
+   "proveedor": "Mayorista Central",
+   "presentacion": 1000,
+   "unidad": "gr",
+   "precio_presentacion": 11000
+  },
+  {
+   "id": 39,
+   "nombre": "Arequipe",
+   "tipo": "ALIMENTO",
+   "categoria": "Abarrotes",
+   "proveedor": "Mayorista Central",
+   "presentacion": 1000,
+   "unidad": "gr",
+   "precio_presentacion": 10500
+  },
+  {
+   "id": 40,
+   "nombre": "Lluvia de colores",
+   "tipo": "ALIMENTO",
+   "categoria": "Abarrotes",
+   "proveedor": "Mayorista Central",
+   "presentacion": 500,
+   "unidad": "gr",
+   "precio_presentacion": 7500
+  },
+  {
+   "id": 41,
+   "nombre": "Chips de chocolate",
+   "tipo": "ALIMENTO",
+   "categoria": "Abarrotes",
+   "proveedor": "Mayorista Central",
+   "presentacion": 500,
+   "unidad": "gr",
+   "precio_presentacion": 21000
+  },
+  {
+   "id": 42,
+   "nombre": "Café molido",
+   "tipo": "ALIMENTO",
+   "categoria": "Bebidas",
+   "proveedor": "Tostadora El Cerro",
+   "presentacion": 500,
+   "unidad": "gr",
+   "precio_presentacion": 16000
+  },
+  {
+   "id": 43,
+   "nombre": "Chocolate en polvo",
+   "tipo": "ALIMENTO",
+   "categoria": "Bebidas",
+   "proveedor": "Mayorista Central",
+   "presentacion": 500,
+   "unidad": "gr",
+   "precio_presentacion": 12000
+  },
+  {
+   "id": 44,
+   "nombre": "Salsa de la casa",
+   "tipo": "ALIMENTO",
+   "categoria": "Abarrotes",
+   "proveedor": "Mayorista Central",
+   "presentacion": 1000,
+   "unidad": "gr",
+   "precio_presentacion": 8900
+  },
+  {
+   "id": 45,
+   "nombre": "Papas chips",
+   "tipo": "ALIMENTO",
+   "categoria": "Abarrotes",
+   "proveedor": "Mayorista Central",
+   "presentacion": 1,
+   "unidad": "und",
+   "precio_presentacion": 900
+  },
+  {
+   "id": 46,
+   "nombre": "Hielo",
+   "tipo": "OTRO",
+   "categoria": "Otros",
+   "proveedor": "Hielos del Norte",
+   "presentacion": 1000,
+   "unidad": "gr",
+   "precio_presentacion": 600
+  },
+  {
+   "id": 47,
+   "nombre": "Vaso y tapa",
+   "tipo": "OTRO",
+   "categoria": "Desechables",
+   "proveedor": "Empaques Express",
+   "presentacion": 1,
+   "unidad": "und",
+   "precio_presentacion": 520
+  },
+  {
+   "id": 48,
+   "nombre": "Empaque sándwich",
+   "tipo": "OTRO",
+   "categoria": "Desechables",
+   "proveedor": "Empaques Express",
+   "presentacion": 1,
+   "unidad": "und",
+   "precio_presentacion": 430
+  }
+ ],
+ "preparaciones": [
+  {
+   "id": 1,
+   "nombre": "Pollo desmechado",
+   "rendimiento": 800.0,
+   "unidad": "gr",
+   "lineas": [
+    {
+     "nombre": "Pechuga de pollo",
+     "cantidad": 1000.0,
+     "unidad": "gr",
+     "insumo_id": 10
+    },
+    {
+     "nombre": "Cebolla caramelizada",
+     "cantidad": 150.0,
+     "unidad": "gr",
+     "insumo_id": 7
+    },
+    {
+     "nombre": "Sal",
+     "cantidad": 10.0,
+     "unidad": "gr",
+     "insumo_id": 35
+    }
+   ]
+  },
+  {
+   "id": 2,
+   "nombre": "Masa de waffle",
+   "rendimiento": 12.0,
+   "unidad": "und",
+   "lineas": [
+    {
+     "nombre": "Leche entera",
+     "cantidad": 500.0,
+     "unidad": "gr",
+     "insumo_id": 16
+    },
+    {
+     "nombre": "Huevos",
+     "cantidad": 3.0,
+     "unidad": "und",
+     "insumo_id": 20
+    },
+    {
+     "nombre": "Esencia de vainilla",
+     "cantidad": 30.0,
+     "unidad": "gr",
+     "insumo_id": 37
+    },
+    {
+     "nombre": "Mantequilla",
+     "cantidad": 90.0,
+     "unidad": "gr",
+     "insumo_id": 19
+    },
+    {
+     "nombre": "Azúcar",
+     "cantidad": 200.0,
+     "unidad": "gr",
+     "insumo_id": 34
+    },
+    {
+     "nombre": "Polvo de hornear",
+     "cantidad": 5.0,
+     "unidad": "gr",
+     "insumo_id": 36
+    },
+    {
+     "nombre": "Harina de trigo",
+     "cantidad": 600.0,
+     "unidad": "gr",
+     "insumo_id": 33
+    }
+   ]
+  },
+  {
+   "id": 3,
+   "nombre": "Salsa de maíz dulce",
+   "rendimiento": 900.0,
+   "unidad": "gr",
+   "lineas": [
+    {
+     "nombre": "Maíz tierno",
+     "cantidad": 500.0,
+     "unidad": "gr",
+     "insumo_id": 8
+    },
+    {
+     "nombre": "Crema de leche",
+     "cantidad": 300.0,
+     "unidad": "gr",
+     "insumo_id": 17
+    },
+    {
+     "nombre": "Azúcar",
+     "cantidad": 40.0,
+     "unidad": "gr",
+     "insumo_id": 34
+    }
+   ]
+  },
+  {
+   "id": 4,
+   "nombre": "Masa de crepe",
+   "rendimiento": 10.0,
+   "unidad": "und",
+   "lineas": [
+    {
+     "nombre": "Leche entera",
+     "cantidad": 500.0,
+     "unidad": "gr",
+     "insumo_id": 16
+    },
+    {
+     "nombre": "Huevos",
+     "cantidad": 2.0,
+     "unidad": "und",
+     "insumo_id": 20
+    },
+    {
+     "nombre": "Harina de trigo",
+     "cantidad": 250.0,
+     "unidad": "gr",
+     "insumo_id": 33
+    },
+    {
+     "nombre": "Mantequilla",
+     "cantidad": 40.0,
+     "unidad": "gr",
+     "insumo_id": 19
+    }
+   ]
+  }
+ ],
+ "categorias": [
+  "Sánduches",
+  "Crepes",
+  "Copas de helado",
+  "Helados infantiles",
+  "Waffles",
+  "Malteadas",
+  "Bebidas",
+  "Jugos",
+  "Limonadas",
+  "Antojos",
+  "Snacks",
+  "Adiciones"
+ ],
+ "productos": [
+  {
+   "id": 1,
+   "nombre": "Clásico de pollo",
+   "categoria": "Sánduches",
+   "precio": 16500,
+   "descripcion": "Pan artesanal, lechuga, tomate, pollo desmechado y salsa de maíz.",
+   "activo": true,
+   "lineas": [
+    {
+     "nombre": "Pan artesanal",
+     "cantidad": 1.0,
+     "unidad": "und",
+     "insumo_id": 1
+    },
+    {
+     "nombre": "Lechuga crespa",
+     "cantidad": 10.0,
+     "unidad": "gr",
+     "insumo_id": 5
+    },
+    {
+     "nombre": "Tomate chonto",
+     "cantidad": 40.0,
+     "unidad": "gr",
+     "insumo_id": 6
+    },
+    {
+     "nombre": "Pollo desmechado",
+     "cantidad": 55.0,
+     "unidad": "gr",
+     "preparacion_id": 1
+    },
+    {
+     "nombre": "Salsa de maíz dulce",
+     "cantidad": 40.0,
+     "unidad": "gr",
+     "preparacion_id": 3
+    },
+    {
+     "nombre": "Queso mozzarella",
+     "cantidad": 35.0,
+     "unidad": "gr",
+     "insumo_id": 14
+    },
+    {
+     "nombre": "Mano de obra",
+     "cantidad": 1.0,
+     "unidad": "",
+     "costo_fijo": 700.0
+    },
+    {
+     "nombre": "Empaque",
+     "cantidad": 1.0,
+     "unidad": "",
+     "costo_fijo": 430.0
+    }
+   ]
+  },
+  {
+   "id": 2,
+   "nombre": "Jamón y queso",
+   "categoria": "Sánduches",
+   "precio": 14500,
+   "descripcion": "Pan artesanal, jamón de cerdo y queso mozzarella gratinado.",
+   "activo": true,
+   "lineas": [
+    {
+     "nombre": "Pan artesanal",
+     "cantidad": 1.0,
+     "unidad": "und",
+     "insumo_id": 1
+    },
+    {
+     "nombre": "Jamón de cerdo",
+     "cantidad": 50.0,
+     "unidad": "gr",
+     "insumo_id": 11
+    },
+    {
+     "nombre": "Queso mozzarella",
+     "cantidad": 50.0,
+     "unidad": "gr",
+     "insumo_id": 14
+    },
+    {
+     "nombre": "Salsa de la casa",
+     "cantidad": 15.0,
+     "unidad": "gr",
+     "insumo_id": 44
+    },
+    {
+     "nombre": "Mano de obra",
+     "cantidad": 1.0,
+     "unidad": "",
+     "costo_fijo": 700.0
+    },
+    {
+     "nombre": "Empaque",
+     "cantidad": 1.0,
+     "unidad": "",
+     "costo_fijo": 430.0
+    }
+   ]
+  },
+  {
+   "id": 3,
+   "nombre": "Cubano",
+   "categoria": "Sánduches",
+   "precio": 19000,
+   "descripcion": "Brioche, carne desmechada, tocineta, queso y cebolla caramelizada.",
+   "activo": true,
+   "lineas": [
+    {
+     "nombre": "Pan brioche",
+     "cantidad": 1.0,
+     "unidad": "und",
+     "insumo_id": 2
+    },
+    {
+     "nombre": "Carne desmechada",
+     "cantidad": 60.0,
+     "unidad": "gr",
+     "insumo_id": 13
+    },
+    {
+     "nombre": "Tocineta",
+     "cantidad": 20.0,
+     "unidad": "gr",
+     "insumo_id": 12
+    },
+    {
+     "nombre": "Queso doble crema",
+     "cantidad": 40.0,
+     "unidad": "gr",
+     "insumo_id": 15
+    },
+    {
+     "nombre": "Cebolla caramelizada",
+     "cantidad": 25.0,
+     "unidad": "gr",
+     "insumo_id": 7
+    },
+    {
+     "nombre": "Mano de obra",
+     "cantidad": 1.0,
+     "unidad": "",
+     "costo_fijo": 700.0
+    },
+    {
+     "nombre": "Empaque",
+     "cantidad": 1.0,
+     "unidad": "",
+     "costo_fijo": 430.0
+    }
+   ]
+  },
+  {
+   "id": 4,
+   "nombre": "Veggie",
+   "categoria": "Sánduches",
+   "precio": 15500,
+   "descripcion": "Pan artesanal, aguacate, tomate, lechuga y queso doble crema.",
+   "activo": true,
+   "lineas": [
+    {
+     "nombre": "Pan artesanal",
+     "cantidad": 1.0,
+     "unidad": "und",
+     "insumo_id": 1
+    },
+    {
+     "nombre": "Aguacate",
+     "cantidad": 50.0,
+     "unidad": "gr",
+     "insumo_id": 9
+    },
+    {
+     "nombre": "Tomate chonto",
+     "cantidad": 40.0,
+     "unidad": "gr",
+     "insumo_id": 6
+    },
+    {
+     "nombre": "Lechuga crespa",
+     "cantidad": 15.0,
+     "unidad": "gr",
+     "insumo_id": 5
+    },
+    {
+     "nombre": "Queso doble crema",
+     "cantidad": 40.0,
+     "unidad": "gr",
+     "insumo_id": 15
+    },
+    {
+     "nombre": "Mano de obra",
+     "cantidad": 1.0,
+     "unidad": "",
+     "costo_fijo": 700.0
+    },
+    {
+     "nombre": "Empaque",
+     "cantidad": 1.0,
+     "unidad": "",
+     "costo_fijo": 430.0
+    }
+   ]
+  },
+  {
+   "id": 5,
+   "nombre": "Miel y mostaza",
+   "categoria": "Sánduches",
+   "precio": 17500,
+   "descripcion": "Brioche, pollo, tocineta y salsa agridulce de la casa.",
+   "activo": true,
+   "lineas": [
+    {
+     "nombre": "Pan brioche",
+     "cantidad": 1.0,
+     "unidad": "und",
+     "insumo_id": 2
+    },
+    {
+     "nombre": "Pollo desmechado",
+     "cantidad": 55.0,
+     "unidad": "gr",
+     "preparacion_id": 1
+    },
+    {
+     "nombre": "Tocineta",
+     "cantidad": 15.0,
+     "unidad": "gr",
+     "insumo_id": 12
+    },
+    {
+     "nombre": "Salsa de la casa",
+     "cantidad": 25.0,
+     "unidad": "gr",
+     "insumo_id": 44
+    },
+    {
+     "nombre": "Mano de obra",
+     "cantidad": 1.0,
+     "unidad": "",
+     "costo_fijo": 700.0
+    },
+    {
+     "nombre": "Empaque",
+     "cantidad": 1.0,
+     "unidad": "",
+     "costo_fijo": 430.0
+    }
+   ]
+  },
+  {
+   "id": 6,
+   "nombre": "Crepe de pollo",
+   "categoria": "Crepes",
+   "precio": 21500,
+   "descripcion": "Crepe salado con pollo desmechado, maíz y queso.",
+   "activo": true,
+   "lineas": [
+    {
+     "nombre": "Masa de crepe",
+     "cantidad": 1.0,
+     "unidad": "und",
+     "preparacion_id": 4
+    },
+    {
+     "nombre": "Pollo desmechado",
+     "cantidad": 70.0,
+     "unidad": "gr",
+     "preparacion_id": 1
+    },
+    {
+     "nombre": "Queso mozzarella",
+     "cantidad": 40.0,
+     "unidad": "gr",
+     "insumo_id": 14
+    },
+    {
+     "nombre": "Salsa de maíz dulce",
+     "cantidad": 40.0,
+     "unidad": "gr",
+     "preparacion_id": 3
+    },
+    {
+     "nombre": "Mano de obra",
+     "cantidad": 1.0,
+     "unidad": "",
+     "costo_fijo": 700.0
+    },
+    {
+     "nombre": "Empaque",
+     "cantidad": 1.0,
+     "unidad": "",
+     "costo_fijo": 430.0
+    }
+   ]
+  },
+  {
+   "id": 7,
+   "nombre": "Crepe de fresa",
+   "categoria": "Crepes",
+   "precio": 15500,
+   "descripcion": "Crepe dulce con fresas, arequipe y helado de vainilla.",
+   "activo": true,
+   "lineas": [
+    {
+     "nombre": "Masa de crepe",
+     "cantidad": 1.0,
+     "unidad": "und",
+     "preparacion_id": 4
+    },
+    {
+     "nombre": "Fresa",
+     "cantidad": 60.0,
+     "unidad": "gr",
+     "insumo_id": 26
+    },
+    {
+     "nombre": "Arequipe",
+     "cantidad": 25.0,
+     "unidad": "gr",
+     "insumo_id": 39
+    },
+    {
+     "nombre": "Helado de vainilla",
+     "cantidad": 50.0,
+     "unidad": "gr",
+     "insumo_id": 21
+    },
+    {
+     "nombre": "Mano de obra",
+     "cantidad": 1.0,
+     "unidad": "",
+     "costo_fijo": 700.0
+    },
+    {
+     "nombre": "Empaque",
+     "cantidad": 1.0,
+     "unidad": "",
+     "costo_fijo": 430.0
+    }
+   ]
+  },
+  {
+   "id": 8,
+   "nombre": "Crepe de durazno",
+   "categoria": "Crepes",
+   "precio": 14500,
+   "descripcion": "Crepe dulce con durazno, crema y salsa de chocolate.",
+   "activo": true,
+   "lineas": [
+    {
+     "nombre": "Masa de crepe",
+     "cantidad": 1.0,
+     "unidad": "und",
+     "preparacion_id": 4
+    },
+    {
+     "nombre": "Durazno en almíbar",
+     "cantidad": 70.0,
+     "unidad": "gr",
+     "insumo_id": 28
+    },
+    {
+     "nombre": "Crema de leche",
+     "cantidad": 30.0,
+     "unidad": "gr",
+     "insumo_id": 17
+    },
+    {
+     "nombre": "Salsa de chocolate",
+     "cantidad": 20.0,
+     "unidad": "gr",
+     "insumo_id": 38
+    },
+    {
+     "nombre": "Mano de obra",
+     "cantidad": 1.0,
+     "unidad": "",
+     "costo_fijo": 700.0
+    },
+    {
+     "nombre": "Empaque",
+     "cantidad": 1.0,
+     "unidad": "",
+     "costo_fijo": 430.0
+    }
+   ]
+  },
+  {
+   "id": 9,
+   "nombre": "Copa Brisa",
+   "categoria": "Copas de helado",
+   "precio": 13500,
+   "descripcion": "Dos bolas de vainilla y fresa, fresas frescas y lluvia de colores.",
+   "activo": true,
+   "lineas": [
+    {
+     "nombre": "Helado de vainilla",
+     "cantidad": 70.0,
+     "unidad": "gr",
+     "insumo_id": 21
+    },
+    {
+     "nombre": "Helado de fresa",
+     "cantidad": 70.0,
+     "unidad": "gr",
+     "insumo_id": 23
+    },
+    {
+     "nombre": "Fresa",
+     "cantidad": 40.0,
+     "unidad": "gr",
+     "insumo_id": 26
+    },
+    {
+     "nombre": "Lluvia de colores",
+     "cantidad": 8.0,
+     "unidad": "gr",
+     "insumo_id": 40
+    },
+    {
+     "nombre": "Mano de obra",
+     "cantidad": 1.0,
+     "unidad": "",
+     "costo_fijo": 700.0
+    },
+    {
+     "nombre": "Empaque",
+     "cantidad": 1.0,
+     "unidad": "",
+     "costo_fijo": 430.0
+    }
+   ]
+  },
+  {
+   "id": 10,
+   "nombre": "Copa Volcán",
+   "categoria": "Copas de helado",
+   "precio": 16000,
+   "descripcion": "Helado de chocolate y arequipe, salsa de chocolate y chips.",
+   "activo": true,
+   "lineas": [
+    {
+     "nombre": "Helado de chocolate",
+     "cantidad": 80.0,
+     "unidad": "gr",
+     "insumo_id": 22
+    },
+    {
+     "nombre": "Helado de arequipe",
+     "cantidad": 70.0,
+     "unidad": "gr",
+     "insumo_id": 24
+    },
+    {
+     "nombre": "Salsa de chocolate",
+     "cantidad": 25.0,
+     "unidad": "gr",
+     "insumo_id": 38
+    },
+    {
+     "nombre": "Chips de chocolate",
+     "cantidad": 10.0,
+     "unidad": "gr",
+     "insumo_id": 41
+    },
+    {
+     "nombre": "Mano de obra",
+     "cantidad": 1.0,
+     "unidad": "",
+     "costo_fijo": 900.0
+    },
+    {
+     "nombre": "Empaque",
+     "cantidad": 1.0,
+     "unidad": "",
+     "costo_fijo": 430.0
+    }
+   ]
+  },
+  {
+   "id": 11,
+   "nombre": "Copa Tropical",
+   "categoria": "Copas de helado",
+   "precio": 15500,
+   "descripcion": "Helado de maracuyá, mango, banano y crema.",
+   "activo": true,
+   "lineas": [
+    {
+     "nombre": "Helado de maracuyá",
+     "cantidad": 90.0,
+     "unidad": "gr",
+     "insumo_id": 25
+    },
+    {
+     "nombre": "Mango",
+     "cantidad": 50.0,
+     "unidad": "gr",
+     "insumo_id": 32
+    },
+    {
+     "nombre": "Banano",
+     "cantidad": 50.0,
+     "unidad": "gr",
+     "insumo_id": 27
+    },
+    {
+     "nombre": "Crema de leche",
+     "cantidad": 20.0,
+     "unidad": "gr",
+     "insumo_id": 17
+    },
+    {
+     "nombre": "Mano de obra",
+     "cantidad": 1.0,
+     "unidad": "",
+     "costo_fijo": 700.0
+    },
+    {
+     "nombre": "Empaque",
+     "cantidad": 1.0,
+     "unidad": "",
+     "costo_fijo": 430.0
+    }
+   ]
+  },
+  {
+   "id": 12,
+   "nombre": "Banana split",
+   "categoria": "Copas de helado",
+   "precio": 17500,
+   "descripcion": "Banano, tres bolas de helado, salsa de chocolate y chips.",
+   "activo": true,
+   "lineas": [
+    {
+     "nombre": "Banano",
+     "cantidad": 120.0,
+     "unidad": "gr",
+     "insumo_id": 27
+    },
+    {
+     "nombre": "Helado de vainilla",
+     "cantidad": 60.0,
+     "unidad": "gr",
+     "insumo_id": 21
+    },
+    {
+     "nombre": "Helado de chocolate",
+     "cantidad": 60.0,
+     "unidad": "gr",
+     "insumo_id": 22
+    },
+    {
+     "nombre": "Helado de fresa",
+     "cantidad": 60.0,
+     "unidad": "gr",
+     "insumo_id": 23
+    },
+    {
+     "nombre": "Salsa de chocolate",
+     "cantidad": 25.0,
+     "unidad": "gr",
+     "insumo_id": 38
+    },
+    {
+     "nombre": "Chips de chocolate",
+     "cantidad": 8.0,
+     "unidad": "gr",
+     "insumo_id": 41
+    },
+    {
+     "nombre": "Mano de obra",
+     "cantidad": 1.0,
+     "unidad": "",
+     "costo_fijo": 1000.0
+    },
+    {
+     "nombre": "Empaque",
+     "cantidad": 1.0,
+     "unidad": "",
+     "costo_fijo": 430.0
+    }
+   ]
+  },
+  {
+   "id": 13,
+   "nombre": "Conito feliz",
+   "categoria": "Helados infantiles",
+   "precio": 7500,
+   "descripcion": "Una bola de helado en cono con lluvia de colores.",
+   "activo": true,
+   "lineas": [
+    {
+     "nombre": "Cono de galleta",
+     "cantidad": 1.0,
+     "unidad": "und",
+     "insumo_id": 3
+    },
+    {
+     "nombre": "Helado de vainilla",
+     "cantidad": 70.0,
+     "unidad": "gr",
+     "insumo_id": 21
+    },
+    {
+     "nombre": "Lluvia de colores",
+     "cantidad": 5.0,
+     "unidad": "gr",
+     "insumo_id": 40
+    },
+    {
+     "nombre": "Mano de obra",
+     "cantidad": 1.0,
+     "unidad": "",
+     "costo_fijo": 300.0
+    }
+   ]
+  },
+  {
+   "id": 14,
+   "nombre": "Osito de fresa",
+   "categoria": "Helados infantiles",
+   "precio": 9500,
+   "descripcion": "Dos bolas de fresa y vainilla con galleta.",
+   "activo": true,
+   "lineas": [
+    {
+     "nombre": "Helado de fresa",
+     "cantidad": 70.0,
+     "unidad": "gr",
+     "insumo_id": 23
+    },
+    {
+     "nombre": "Helado de vainilla",
+     "cantidad": 60.0,
+     "unidad": "gr",
+     "insumo_id": 21
+    },
+    {
+     "nombre": "Oblea",
+     "cantidad": 2.0,
+     "unidad": "und",
+     "insumo_id": 4
+    },
+    {
+     "nombre": "Mano de obra",
+     "cantidad": 1.0,
+     "unidad": "",
+     "costo_fijo": 700.0
+    },
+    {
+     "nombre": "Empaque",
+     "cantidad": 1.0,
+     "unidad": "",
+     "costo_fijo": 430.0
+    }
+   ]
+  },
+  {
+   "id": 15,
+   "nombre": "Waffle clásico",
+   "categoria": "Waffles",
+   "precio": 15500,
+   "descripcion": "Waffle con helado de vainilla y salsa de chocolate.",
+   "activo": true,
+   "lineas": [
+    {
+     "nombre": "Masa de waffle",
+     "cantidad": 1.0,
+     "unidad": "und",
+     "preparacion_id": 2
+    },
+    {
+     "nombre": "Helado de vainilla",
+     "cantidad": 70.0,
+     "unidad": "gr",
+     "insumo_id": 21
+    },
+    {
+     "nombre": "Salsa de chocolate",
+     "cantidad": 25.0,
+     "unidad": "gr",
+     "insumo_id": 38
+    },
+    {
+     "nombre": "Mano de obra",
+     "cantidad": 1.0,
+     "unidad": "",
+     "costo_fijo": 700.0
+    },
+    {
+     "nombre": "Empaque",
+     "cantidad": 1.0,
+     "unidad": "",
+     "costo_fijo": 430.0
+    }
+   ]
+  },
+  {
+   "id": 16,
+   "nombre": "Waffle de frutas",
+   "categoria": "Waffles",
+   "precio": 16500,
+   "descripcion": "Waffle con fresas, banano, crema y arequipe.",
+   "activo": true,
+   "lineas": [
+    {
+     "nombre": "Masa de waffle",
+     "cantidad": 1.0,
+     "unidad": "und",
+     "preparacion_id": 2
+    },
+    {
+     "nombre": "Fresa",
+     "cantidad": 50.0,
+     "unidad": "gr",
+     "insumo_id": 26
+    },
+    {
+     "nombre": "Banano",
+     "cantidad": 50.0,
+     "unidad": "gr",
+     "insumo_id": 27
+    },
+    {
+     "nombre": "Crema de leche",
+     "cantidad": 20.0,
+     "unidad": "gr",
+     "insumo_id": 17
+    },
+    {
+     "nombre": "Arequipe",
+     "cantidad": 20.0,
+     "unidad": "gr",
+     "insumo_id": 39
+    },
+    {
+     "nombre": "Mano de obra",
+     "cantidad": 1.0,
+     "unidad": "",
+     "costo_fijo": 700.0
+    },
+    {
+     "nombre": "Empaque",
+     "cantidad": 1.0,
+     "unidad": "",
+     "costo_fijo": 430.0
+    }
+   ]
+  },
+  {
+   "id": 17,
+   "nombre": "Malteada de vainilla",
+   "categoria": "Malteadas",
+   "precio": 12500,
+   "descripcion": "Helado de vainilla, leche y crema.",
+   "activo": true,
+   "lineas": [
+    {
+     "nombre": "Helado de vainilla",
+     "cantidad": 150.0,
+     "unidad": "gr",
+     "insumo_id": 21
+    },
+    {
+     "nombre": "Leche entera",
+     "cantidad": 200.0,
+     "unidad": "gr",
+     "insumo_id": 16
+    },
+    {
+     "nombre": "Vaso y tapa",
+     "cantidad": 1.0,
+     "unidad": "und",
+     "insumo_id": 47
+    },
+    {
+     "nombre": "Mano de obra",
+     "cantidad": 1.0,
+     "unidad": "",
+     "costo_fijo": 700.0
+    }
+   ]
+  },
+  {
+   "id": 18,
+   "nombre": "Malteada de chocolate",
+   "categoria": "Malteadas",
+   "precio": 13000,
+   "descripcion": "Helado de chocolate, leche y salsa de chocolate.",
+   "activo": true,
+   "lineas": [
+    {
+     "nombre": "Helado de chocolate",
+     "cantidad": 150.0,
+     "unidad": "gr",
+     "insumo_id": 22
+    },
+    {
+     "nombre": "Leche entera",
+     "cantidad": 200.0,
+     "unidad": "gr",
+     "insumo_id": 16
+    },
+    {
+     "nombre": "Salsa de chocolate",
+     "cantidad": 20.0,
+     "unidad": "gr",
+     "insumo_id": 38
+    },
+    {
+     "nombre": "Vaso y tapa",
+     "cantidad": 1.0,
+     "unidad": "und",
+     "insumo_id": 47
+    },
+    {
+     "nombre": "Mano de obra",
+     "cantidad": 1.0,
+     "unidad": "",
+     "costo_fijo": 700.0
+    }
+   ]
+  },
+  {
+   "id": 19,
+   "nombre": "Malteada de fresa",
+   "categoria": "Malteadas",
+   "precio": 13000,
+   "descripcion": "Helado de fresa, fresas frescas y leche.",
+   "activo": true,
+   "lineas": [
+    {
+     "nombre": "Helado de fresa",
+     "cantidad": 150.0,
+     "unidad": "gr",
+     "insumo_id": 23
+    },
+    {
+     "nombre": "Fresa",
+     "cantidad": 40.0,
+     "unidad": "gr",
+     "insumo_id": 26
+    },
+    {
+     "nombre": "Leche entera",
+     "cantidad": 200.0,
+     "unidad": "gr",
+     "insumo_id": 16
+    },
+    {
+     "nombre": "Vaso y tapa",
+     "cantidad": 1.0,
+     "unidad": "und",
+     "insumo_id": 47
+    },
+    {
+     "nombre": "Mano de obra",
+     "cantidad": 1.0,
+     "unidad": "",
+     "costo_fijo": 700.0
+    }
+   ]
+  },
+  {
+   "id": 20,
+   "nombre": "Tinto",
+   "categoria": "Bebidas",
+   "precio": 2800,
+   "descripcion": "Café de la casa.",
+   "activo": true,
+   "lineas": [
+    {
+     "nombre": "Café molido",
+     "cantidad": 12.0,
+     "unidad": "gr",
+     "insumo_id": 42
+    },
+    {
+     "nombre": "Vaso y tapa",
+     "cantidad": 1.0,
+     "unidad": "und",
+     "insumo_id": 47
+    },
+    {
+     "nombre": "Mano de obra",
+     "cantidad": 1.0,
+     "unidad": "",
+     "costo_fijo": 200.0
+    }
+   ]
+  },
+  {
+   "id": 21,
+   "nombre": "Capuchino",
+   "categoria": "Bebidas",
+   "precio": 7500,
+   "descripcion": "Café con leche espumada.",
+   "activo": true,
+   "lineas": [
+    {
+     "nombre": "Café molido",
+     "cantidad": 14.0,
+     "unidad": "gr",
+     "insumo_id": 42
+    },
+    {
+     "nombre": "Leche entera",
+     "cantidad": 150.0,
+     "unidad": "gr",
+     "insumo_id": 16
+    },
+    {
+     "nombre": "Vaso y tapa",
+     "cantidad": 1.0,
+     "unidad": "und",
+     "insumo_id": 47
+    },
+    {
+     "nombre": "Mano de obra",
+     "cantidad": 1.0,
+     "unidad": "",
+     "costo_fijo": 700.0
+    }
+   ]
+  },
+  {
+   "id": 22,
+   "nombre": "Chocolate caliente",
+   "categoria": "Bebidas",
+   "precio": 7000,
+   "descripcion": "Chocolate con leche.",
+   "activo": true,
+   "lineas": [
+    {
+     "nombre": "Chocolate en polvo",
+     "cantidad": 25.0,
+     "unidad": "gr",
+     "insumo_id": 43
+    },
+    {
+     "nombre": "Leche entera",
+     "cantidad": 200.0,
+     "unidad": "gr",
+     "insumo_id": 16
+    },
+    {
+     "nombre": "Vaso y tapa",
+     "cantidad": 1.0,
+     "unidad": "und",
+     "insumo_id": 47
+    },
+    {
+     "nombre": "Mano de obra",
+     "cantidad": 1.0,
+     "unidad": "",
+     "costo_fijo": 700.0
+    }
+   ]
+  },
+  {
+   "id": 23,
+   "nombre": "Agua embotellada",
+   "categoria": "Bebidas",
+   "precio": 3500,
+   "descripcion": "Botella de 500 ml (se revende, sin receta).",
+   "activo": true,
+   "lineas": []
+  },
+  {
+   "id": 24,
+   "nombre": "Soda saborizada",
+   "categoria": "Bebidas",
+   "precio": 8500,
+   "descripcion": "Soda con jarabe de frutas.",
+   "activo": true,
+   "lineas": [
+    {
+     "nombre": "Hielo",
+     "cantidad": 150.0,
+     "unidad": "gr",
+     "insumo_id": 46
+    },
+    {
+     "nombre": "Vaso y tapa",
+     "cantidad": 1.0,
+     "unidad": "und",
+     "insumo_id": 47
+    },
+    {
+     "nombre": "Azúcar",
+     "cantidad": 20.0,
+     "unidad": "gr",
+     "insumo_id": 34
+    },
+    {
+     "nombre": "Mano de obra",
+     "cantidad": 1.0,
+     "unidad": "",
+     "costo_fijo": 700.0
+    }
+   ]
+  },
+  {
+   "id": 25,
+   "nombre": "Jugo de maracuyá",
+   "categoria": "Jugos",
+   "precio": 6500,
+   "descripcion": "En agua o en leche.",
+   "activo": true,
+   "lineas": [
+    {
+     "nombre": "Maracuyá",
+     "cantidad": 120.0,
+     "unidad": "gr",
+     "insumo_id": 30
+    },
+    {
+     "nombre": "Azúcar",
+     "cantidad": 15.0,
+     "unidad": "gr",
+     "insumo_id": 34
+    },
+    {
+     "nombre": "Vaso y tapa",
+     "cantidad": 1.0,
+     "unidad": "und",
+     "insumo_id": 47
+    },
+    {
+     "nombre": "Mano de obra",
+     "cantidad": 1.0,
+     "unidad": "",
+     "costo_fijo": 700.0
+    }
+   ]
+  },
+  {
+   "id": 26,
+   "nombre": "Jugo de mora",
+   "categoria": "Jugos",
+   "precio": 6500,
+   "descripcion": "En agua o en leche.",
+   "activo": true,
+   "lineas": [
+    {
+     "nombre": "Mora",
+     "cantidad": 120.0,
+     "unidad": "gr",
+     "insumo_id": 29
+    },
+    {
+     "nombre": "Azúcar",
+     "cantidad": 15.0,
+     "unidad": "gr",
+     "insumo_id": 34
+    },
+    {
+     "nombre": "Vaso y tapa",
+     "cantidad": 1.0,
+     "unidad": "und",
+     "insumo_id": 47
+    },
+    {
+     "nombre": "Mano de obra",
+     "cantidad": 1.0,
+     "unidad": "",
+     "costo_fijo": 700.0
+    }
+   ]
+  },
+  {
+   "id": 27,
+   "nombre": "Jugo de mango",
+   "categoria": "Jugos",
+   "precio": 6500,
+   "descripcion": "En agua o en leche.",
+   "activo": true,
+   "lineas": [
+    {
+     "nombre": "Mango",
+     "cantidad": 150.0,
+     "unidad": "gr",
+     "insumo_id": 32
+    },
+    {
+     "nombre": "Azúcar",
+     "cantidad": 10.0,
+     "unidad": "gr",
+     "insumo_id": 34
+    },
+    {
+     "nombre": "Vaso y tapa",
+     "cantidad": 1.0,
+     "unidad": "und",
+     "insumo_id": 47
+    },
+    {
+     "nombre": "Mano de obra",
+     "cantidad": 1.0,
+     "unidad": "",
+     "costo_fijo": 700.0
+    }
+   ]
+  },
+  {
+   "id": 28,
+   "nombre": "Jugo de fresa",
+   "categoria": "Jugos",
+   "precio": 6500,
+   "descripcion": "En agua o en leche.",
+   "activo": true,
+   "lineas": [
+    {
+     "nombre": "Fresa",
+     "cantidad": 120.0,
+     "unidad": "gr",
+     "insumo_id": 26
+    },
+    {
+     "nombre": "Azúcar",
+     "cantidad": 15.0,
+     "unidad": "gr",
+     "insumo_id": 34
+    },
+    {
+     "nombre": "Vaso y tapa",
+     "cantidad": 1.0,
+     "unidad": "und",
+     "insumo_id": 47
+    },
+    {
+     "nombre": "Mano de obra",
+     "cantidad": 1.0,
+     "unidad": "",
+     "costo_fijo": 700.0
+    }
+   ]
+  },
+  {
+   "id": 29,
+   "nombre": "Limonada natural",
+   "categoria": "Limonadas",
+   "precio": 7000,
+   "descripcion": "Limón fresco y hielo.",
+   "activo": true,
+   "lineas": [
+    {
+     "nombre": "Limón",
+     "cantidad": 100.0,
+     "unidad": "gr",
+     "insumo_id": 31
+    },
+    {
+     "nombre": "Azúcar",
+     "cantidad": 30.0,
+     "unidad": "gr",
+     "insumo_id": 34
+    },
+    {
+     "nombre": "Hielo",
+     "cantidad": 150.0,
+     "unidad": "gr",
+     "insumo_id": 46
+    },
+    {
+     "nombre": "Vaso y tapa",
+     "cantidad": 1.0,
+     "unidad": "und",
+     "insumo_id": 47
+    },
+    {
+     "nombre": "Mano de obra",
+     "cantidad": 1.0,
+     "unidad": "",
+     "costo_fijo": 700.0
+    }
+   ]
+  },
+  {
+   "id": 30,
+   "nombre": "Limonada de mango",
+   "categoria": "Limonadas",
+   "precio": 8500,
+   "descripcion": "Limón y mango maduro.",
+   "activo": true,
+   "lineas": [
+    {
+     "nombre": "Limón",
+     "cantidad": 80.0,
+     "unidad": "gr",
+     "insumo_id": 31
+    },
+    {
+     "nombre": "Mango",
+     "cantidad": 80.0,
+     "unidad": "gr",
+     "insumo_id": 32
+    },
+    {
+     "nombre": "Azúcar",
+     "cantidad": 20.0,
+     "unidad": "gr",
+     "insumo_id": 34
+    },
+    {
+     "nombre": "Vaso y tapa",
+     "cantidad": 1.0,
+     "unidad": "und",
+     "insumo_id": 47
+    },
+    {
+     "nombre": "Mano de obra",
+     "cantidad": 1.0,
+     "unidad": "",
+     "costo_fijo": 700.0
+    }
+   ]
+  },
+  {
+   "id": 31,
+   "nombre": "Cono sencillo",
+   "categoria": "Antojos",
+   "precio": 4000,
+   "descripcion": "Una bola de helado a elegir.",
+   "activo": true,
+   "lineas": [
+    {
+     "nombre": "Cono de galleta",
+     "cantidad": 1.0,
+     "unidad": "und",
+     "insumo_id": 3
+    },
+    {
+     "nombre": "Helado de vainilla",
+     "cantidad": 70.0,
+     "unidad": "gr",
+     "insumo_id": 21
+    },
+    {
+     "nombre": "Mano de obra",
+     "cantidad": 1.0,
+     "unidad": "",
+     "costo_fijo": 250.0
+    }
+   ]
+  },
+  {
+   "id": 32,
+   "nombre": "Cono doble",
+   "categoria": "Antojos",
+   "precio": 6000,
+   "descripcion": "Dos bolas de helado a elegir.",
+   "activo": true,
+   "lineas": [
+    {
+     "nombre": "Cono de galleta",
+     "cantidad": 1.0,
+     "unidad": "und",
+     "insumo_id": 3
+    },
+    {
+     "nombre": "Helado de vainilla",
+     "cantidad": 140.0,
+     "unidad": "gr",
+     "insumo_id": 21
+    },
+    {
+     "nombre": "Mano de obra",
+     "cantidad": 1.0,
+     "unidad": "",
+     "costo_fijo": 350.0
+    }
+   ]
+  },
+  {
+   "id": 33,
+   "nombre": "Brownie con helado",
+   "categoria": "Antojos",
+   "precio": 12500,
+   "descripcion": "Brownie tibio, helado y salsa de chocolate.",
+   "activo": true,
+   "lineas": [
+    {
+     "nombre": "Helado de vainilla",
+     "cantidad": 70.0,
+     "unidad": "gr",
+     "insumo_id": 21
+    },
+    {
+     "nombre": "Salsa de chocolate",
+     "cantidad": 25.0,
+     "unidad": "gr",
+     "insumo_id": 38
+    },
+    {
+     "nombre": "Harina de trigo",
+     "cantidad": 40.0,
+     "unidad": "gr",
+     "insumo_id": 33
+    },
+    {
+     "nombre": "Mano de obra",
+     "cantidad": 1.0,
+     "unidad": "",
+     "costo_fijo": 700.0
+    },
+    {
+     "nombre": "Empaque",
+     "cantidad": 1.0,
+     "unidad": "",
+     "costo_fijo": 430.0
+    }
+   ]
+  },
+  {
+   "id": 34,
+   "nombre": "Oblea con arequipe",
+   "categoria": "Antojos",
+   "precio": 6500,
+   "descripcion": "Dos obleas con arequipe y queso.",
+   "activo": true,
+   "lineas": [
+    {
+     "nombre": "Oblea",
+     "cantidad": 2.0,
+     "unidad": "und",
+     "insumo_id": 4
+    },
+    {
+     "nombre": "Arequipe",
+     "cantidad": 40.0,
+     "unidad": "gr",
+     "insumo_id": 39
+    },
+    {
+     "nombre": "Queso doble crema",
+     "cantidad": 15.0,
+     "unidad": "gr",
+     "insumo_id": 15
+    },
+    {
+     "nombre": "Mano de obra",
+     "cantidad": 1.0,
+     "unidad": "",
+     "costo_fijo": 700.0
+    }
+   ]
+  },
+  {
+   "id": 35,
+   "nombre": "Papas chips",
+   "categoria": "Snacks",
+   "precio": 2800,
+   "descripcion": "Bolsa individual.",
+   "activo": true,
+   "lineas": [
+    {
+     "nombre": "Papas chips",
+     "cantidad": 1.0,
+     "unidad": "und",
+     "insumo_id": 45
+    }
+   ]
+  },
+  {
+   "id": 36,
+   "nombre": "Galleta de avena",
+   "categoria": "Snacks",
+   "precio": 2200,
+   "descripcion": "Hecha en casa.",
+   "activo": true,
+   "lineas": [
+    {
+     "nombre": "Harina de trigo",
+     "cantidad": 30.0,
+     "unidad": "gr",
+     "insumo_id": 33
+    },
+    {
+     "nombre": "Mantequilla",
+     "cantidad": 15.0,
+     "unidad": "gr",
+     "insumo_id": 19
+    },
+    {
+     "nombre": "Azúcar",
+     "cantidad": 15.0,
+     "unidad": "gr",
+     "insumo_id": 34
+    },
+    {
+     "nombre": "Mano de obra",
+     "cantidad": 1.0,
+     "unidad": "",
+     "costo_fijo": 100.0
+    }
+   ]
+  },
+  {
+   "id": 37,
+   "nombre": "Palito de queso",
+   "categoria": "Snacks",
+   "precio": 1800,
+   "descripcion": "Horneado, por unidad.",
+   "activo": true,
+   "lineas": [
+    {
+     "nombre": "Queso doble crema",
+     "cantidad": 25.0,
+     "unidad": "gr",
+     "insumo_id": 15
+    },
+    {
+     "nombre": "Harina de trigo",
+     "cantidad": 20.0,
+     "unidad": "gr",
+     "insumo_id": 33
+    },
+    {
+     "nombre": "Mano de obra",
+     "cantidad": 1.0,
+     "unidad": "",
+     "costo_fijo": 100.0
+    }
+   ]
+  },
+  {
+   "id": 38,
+   "nombre": "Bola de helado",
+   "categoria": "Adiciones",
+   "precio": 4200,
+   "descripcion": "Una bola extra. Se elige el sabor.",
+   "activo": true,
+   "lineas": [
+    {
+     "nombre": "Helado de vainilla",
+     "cantidad": 70.0,
+     "unidad": "gr",
+     "insumo_id": 21
+    },
+    {
+     "nombre": "Mano de obra",
+     "cantidad": 1.0,
+     "unidad": "",
+     "costo_fijo": 100.0
+    }
+   ]
+  },
+  {
+   "id": 39,
+   "nombre": "Fruta o verdura",
+   "categoria": "Adiciones",
+   "precio": 3800,
+   "descripcion": "Porción de fruta o verdura fresca.",
+   "activo": true,
+   "lineas": [
+    {
+     "nombre": "Fresa",
+     "cantidad": 40.0,
+     "unidad": "gr",
+     "insumo_id": 26
+    },
+    {
+     "nombre": "Mano de obra",
+     "cantidad": 1.0,
+     "unidad": "",
+     "costo_fijo": 100.0
+    }
+   ]
+  },
+  {
+   "id": 40,
+   "nombre": "Queso mozzarella extra",
+   "categoria": "Adiciones",
+   "precio": 2800,
+   "descripcion": "Porción adicional.",
+   "activo": true,
+   "lineas": [
+    {
+     "nombre": "Queso mozzarella",
+     "cantidad": 30.0,
+     "unidad": "gr",
+     "insumo_id": 14
+    }
+   ]
+  },
+  {
+   "id": 41,
+   "nombre": "Tocineta extra",
+   "categoria": "Adiciones",
+   "precio": 5500,
+   "descripcion": "Porción adicional.",
+   "activo": true,
+   "lineas": [
+    {
+     "nombre": "Tocineta",
+     "cantidad": 20.0,
+     "unidad": "gr",
+     "insumo_id": 12
+    }
+   ]
+  },
+  {
+   "id": 42,
+   "nombre": "Chantilly",
+   "categoria": "Adiciones",
+   "precio": 3500,
+   "descripcion": "Crema batida.",
+   "activo": true,
+   "lineas": [
+    {
+     "nombre": "Crema de leche",
+     "cantidad": 40.0,
+     "unidad": "gr",
+     "insumo_id": 17
+    },
+    {
+     "nombre": "Mano de obra",
+     "cantidad": 1.0,
+     "unidad": "",
+     "costo_fijo": 100.0
+    }
+   ]
+  },
+  {
+   "id": 43,
+   "nombre": "Topping",
+   "categoria": "Adiciones",
+   "precio": 2300,
+   "descripcion": "Lluvia de colores, chips u otro.",
+   "activo": true,
+   "lineas": [
+    {
+     "nombre": "Chips de chocolate",
+     "cantidad": 8.0,
+     "unidad": "gr",
+     "insumo_id": 41
+    }
+   ]
+  },
+  {
+   "id": 44,
+   "nombre": "Salsa",
+   "categoria": "Adiciones",
+   "precio": 2300,
+   "descripcion": "Chocolate o arequipe.",
+   "activo": true,
+   "lineas": [
+    {
+     "nombre": "Salsa de chocolate",
+     "cantidad": 20.0,
+     "unidad": "gr",
+     "insumo_id": 38
+    }
+   ]
+  }
+ ]
+}

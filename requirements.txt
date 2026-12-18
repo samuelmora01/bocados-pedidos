@@ -1,0 +1,4 @@
+# Mínimo necesario. En Linux, "uvicorn[standard]" agrega uvloop/httptools (más rápido en equipos viejos).
+fastapi>=0.110
+uvicorn>=0.29
+openpyxl>=3.1   # exportación a Excel (solo se carga al exportar)

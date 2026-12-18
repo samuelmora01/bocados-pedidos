@@ -1,0 +1,19 @@
+data/bocados.db*
+backend/.venv/
+__pycache__/
+.pytest_cache/
+.DS_Store
+
+# Secretos y estado del servidor: nunca al repositorio
+data/clave_acceso.txt
+data/direccion_internet.txt
+data/tema_ntfy.txt
+data/logs/
+data/respaldos/
+# APK para instalar en los celulares (se genera con flutter build apk)
+public/descargas/
+
+# Vercel / entornos locales
+.vercel/
+.venv/
+node_modules/
